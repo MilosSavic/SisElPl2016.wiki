@@ -1,7 +1,11 @@
-## Nesigurne komponente
+## A9 Nesigurne komponente
 
 Node security project (nsp) se koristi radi provere da li među kopmonentama koje se instaliraju posredstvom npm-a postoje nesigurne komponente.
 
-## Zaštita osetljivih podataka
+## A6 Zaštita osetljivih podataka
 
 Za zaštitu osetljivih podataka se koristi enkripcija i dekripcija. Osetljivi podaci se enkriptuju pre slanja u bazu, i dekriptuju ukoliko ih je neophodno prikazati.
+
+## A5 Loša konfiguracija (Security misconfiguration)
+
+U skladu sa preporukama sa sajta http://nodegoat.herokuapp.com/tutorial/a5, koristimo najskoriju stabilnu verziju node-a i express-a, ne pokrećemo aplikaciju sa root privilegijama, menjali smo https header-e, između ostalog i preko helmet middleware-a. Helmet se preuzima preko npm-a i pomaže u obezbeđenju express aplikacija tako što setuje određene http header-e. Na ovaj način smo onemogućili da se sajt otvara u okviru frame-a ili iframe-a (zaštita od clickjacking-a), onemogućili cache, zahtevali da se komunikacija odvija isključivo preko https-a, naterali browser da koristimo samo Content-Type koji je podešen u header-u odgovora, umesto da ga nagađa ili snifuje.
