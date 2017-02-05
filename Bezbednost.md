@@ -40,4 +40,4 @@ Zbog nepostojanja registrovanih korisnika, ovaj deo nije veoma značajan.
 
 ## A1 Injekcije
 
-Za sprečavanje JavaScript injekcije na serverskoj strani, u skladu sa preporukama, izbegavali smo eval(), setTimeout(), setInterval(), Function() za obradu korisničkog unosa i koristili smo strict mode. Od NoSQL injekcija nas (ja mislim !!!) dovoljno štiti mongoose koji proverava da li uneti podaci odgovaraju predviđenim tipovima. `$where`, `db.eval`, `mapReduce`, `group` se smatraju nebezbednim funkcijama i mi ih ne koristimo.
+Za sprečavanje JavaScript injekcije na serverskoj strani, u skladu sa preporukama, izbegavali smo `eval()`, `setTimeout()`, `setInterval()`, `Function()` za obradu korisničkog unosa i koristili smo strict mode. Od NoSQL injekcija nas (ja mislim !!!) dovoljno štiti mongoose koji proverava da li uneti podaci odgovaraju predviđenim tipovima. `$where`, `db.eval`, `mapReduce`, `group` se smatraju nebezbednim funkcijama i mi ih ne koristimo.
