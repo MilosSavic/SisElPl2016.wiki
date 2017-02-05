@@ -6,7 +6,7 @@ U ovim aplikacijama se ne koristi korisnički input za redirekciju, tj. sve url-
 
 Node security platform (nsp, https://github.com/nodesecurity/nsp) se koristi za otkrivanje nesigurnih komponenti u node aplikacijama. Ovaj alat se instalira preko npm-a i zatim se može pokrenuti iz komandne linije. Potrebno je izvršiti komandu `nsp check` i posle toga će biti prikazane komponente u aplikaciji za koje je poznato da su ranjive. Lista ranjivih komponenti se nalazi [ovde](https://nodesecurity.io/advisories/).
 
-U Merchant aplikaciji je na ovaj način otkriveno da nools koristi nesigurnu verziju uglify-a.
+U Merchant aplikaciji je na ovaj način otkriveno da nools koristi [nesigurnu verziju uglify-a](https://nodesecurity.io/advisories/48).
 
 ## A8 Cross-Site Request Forgery
 
