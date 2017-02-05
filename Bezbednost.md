@@ -1,8 +1,11 @@
 ## A10 Nevalidirani redirect-i i forward-i
 
+U ovim aplikacijama se ne koristi korisnički input za redirekciju, tj. sve url-ove za redirekciju formira sama aplikacija, tako da nismo u opasnosti od ovakvih napada.
+
 ## A9 Nesigurne komponente
 
-Node security project (nsp) se koristi radi provere da li među kopmonentama koje se instaliraju posredstvom npm-a postoje nesigurne komponente.
+Node security project (nsp, https://github.com/nodesecurity/nsp) se koristi radi provere da li među kopmonentama koje se instaliraju posredstvom npm-a postoje nesigurne komponente. Ovaj alat se instalira preko npm-a i zatim se može pokrenuti iz komandne linije. Potrebno je izvršiti komandu `nsp check` i posle toga će biti prikazana lista komponenti za koje je poznato da su ranjive.
+U Merchant aplikaciji je na ovaj način otkriveno da nools koristi nesigurnu verziju uglify-a.
 
 ## A8 Cross-Site Request Forgery
 
@@ -12,7 +15,8 @@ Zbog nepostojanja registrovanih korisnika, ovaj deo nije veoma značajan.
 
 ## A6 Zaštita osetljivih podataka
 
-Za zaštitu osetljivih podataka se koristi enkripcija i dekripcija. Osetljivi podaci se enkriptuju pre slanja u bazu, i dekriptuju ukoliko ih je neophodno prikazati.
+Za zaštitu osetljivih podataka se koristi enkripcija i dekripcija. Za enkripciju i dekripciju se koristi crypto modul za node. (https://nodejs.org/api/crypto.html)
+Osetljivi podaci se enkriptuju pre slanja u bazu, i dekriptuju ukoliko ih je neophodno prikazati. Algoritam korišćen za enkripciju je AES256.
 
 ## A5 Loša konfiguracija (Security misconfiguration)
 
