@@ -33,7 +33,8 @@ Još jedan potencijalno problematičan segment je redirekcija na success/error/f
   
 ## A3 XSS
 
-Za zaštitu od XSS-a je korišćen modul xss za node (https://www.npmjs.com/package/xss). Ovaj modul sanitizuje podatke pre prosleđivanja u bazu. 
+Za zaštitu od XSS-a je korišćen modul xss za node (https://www.npmjs.com/package/xss, http://jsxss.com/en/index.html). Ovaj modul sanitizuje podatke pre prosleđivanja u bazu. On kontroliše upotrebu tagova i atributa koristeći whitelist. Ovo funkcioniše tako što se kod tagova koji nisu na white listi < i > zamenjuju sa &lt; i &gt;. Ako je atribut u okviru taga koji jeste na white listi, ali taj atribut nije, onda će taj atribut biti uklonjen. Može se koristiti default whitelist, ali i onaj koji sami definišemo. U našoj aplikaciji je korišćen default whitelist.
+
 
 ## A2 Broken Authentication and Session Management
 
