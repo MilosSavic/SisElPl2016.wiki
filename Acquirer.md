@@ -7,4 +7,6 @@ Ona prvo dobije podatke o transakciji od Merchant aplikacije, zatim proverava nj
 Acquirer aplikacija proverava korektnost dobijenih podataka na sledeći način:
 Prvo proverava da li merchant uopšte postoji u bazi Acquirer aplikacije (tabela _sellers_), i ako postoji, da li lozinka odgovara ID-u. Za ostale podatke (Merchant Order ID, Merchant Timestamp, iznos transakcije, error url) samo se proverava da li postoje.
 
-Kada korisnik unese podatke o PAN-u, security code-u, datumu isticanja kartice i imenu i prezimenu, ti podaci se prosleđuju Acquirer veb servisu i tada se podaci proveravaju i izvršava se autorizacija transakcije. Od Acquirer veb servisa Acquirer veb aplikacija dobija rezultate o ishodu transakcije. Te podatke Acquirer veb aplikacija šalje Merchant veb aplikaciji kako bi dobila url na koji će se korisnik redirektovati.  
+Kada korisnik unese podatke o PAN-u, security code-u, datumu isticanja kartice i imenu i prezimenu, ti podaci se prosleđuju Acquirer veb servisu i tada se podaci proveravaju i izvršava se autorizacija transakcije. Od Acquirer veb servisa Acquirer veb aplikacija dobija rezultate o ishodu transakcije. Te podatke Acquirer veb aplikacija šalje Merchant veb aplikaciji kako bi dobila url na koji će se korisnik redirektovati. 
+
+Da bi komunikacija funkcionisala, trgovac mora biti registrovan kod Acquirer veb aplikaciju, tj. Merchant ID i Merchant Password moraju postojati u tabeli _sellers_.
