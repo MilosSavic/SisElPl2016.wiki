@@ -14,9 +14,11 @@ Zbog nepostojanja registrovanih korisnika, ovaj deo nije veoma značajan.
 
 ## A7 Kontrola pristupa
 
+Naša aplikacija nema različite kategorije korisnika, niti bilo kakvu registraciju i logovanje tako da je nemoguće vršiti klasičnu kontrolu pristupa.
+
 ## A6 Zaštita osetljivih podataka
 
-Za zaštitu osetljivih podataka se koristi enkripcija i dekripcija. Za enkripciju i dekripciju se koristi crypto modul za node. (https://nodejs.org/api/crypto.html)
+Za zaštitu osetljivih podataka (kao što je npr. JMBG) se koristi enkripcija i dekripcija. Za enkripciju i dekripciju se koristi crypto modul za node. (https://nodejs.org/api/crypto.html)
 Osetljivi podaci se enkriptuju pre slanja u bazu, i dekriptuju ukoliko ih je neophodno prikazati. Algoritam korišćen za enkripciju je AES256.
 
 ## A5 Loša konfiguracija (Security misconfiguration)
