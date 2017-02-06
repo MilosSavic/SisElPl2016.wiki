@@ -3,4 +3,5 @@ Na ovom repozitorijumu se nalazi studentski projekat iz sistema elektronskog pla
 U pitanju su aplikacije pomoću kojih se implementira kupovina međunarodnog putnog osiguranja.
 
 Merchant i Acquirer veb aplikacije koriste Mongo, Express, Angular i Node.
+
 Acquirer Bank, Payment Card Center i Issuer Bank veb servisi koriste Spring i H2 baze.
