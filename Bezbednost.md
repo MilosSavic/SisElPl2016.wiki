@@ -25,7 +25,7 @@ Osetljivi podaci se enkriptuju pre slanja u bazu, i dekriptuju ukoliko ih je neo
 
 U skladu sa preporukama sa sajta http://nodegoat.herokuapp.com/tutorial/a5, koristimo najskoriju stabilnu verziju node-a i express-a, ne pokrećemo aplikaciju sa root privilegijama, menjali smo https header-e, između ostalog i preko helmet middleware-a. 
 
-Helmet se preuzima preko npm-a i pomaže u obezbeđenju express aplikacija tako što setuje određene http header-e. Na ovaj način smo onemogućili da se sajt otvara u okviru frame-a ili iframe-a (zaštita od clickjacking-a), onemogućili cache, zahtevali da se komunikacija odvija isključivo preko https-a, naterali browser da koristi samo Content-Type koji je podešen u header-u odgovora, umesto da ga nagađa ili snifuje.
+[Helmet](https://www.npmjs.com/package/helmet) se preuzima preko npm-a i pomaže u obezbeđenju express aplikacija tako što setuje određene http header-e. Na ovaj način smo onemogućili da se sajt otvara u okviru frame-a ili iframe-a (zaštita od clickjacking-a), onemogućili cache, zahtevali da se komunikacija odvija isključivo preko https-a, naterali browser da koristi samo Content-Type koji je podešen u header-u odgovora, umesto da ga nagađa ili snifuje.
 
 ## A4 Nesigurne direktne reference ka objektima
 
