@@ -1,4 +1,4 @@
-## A10 Nevalidirani redirect-i i forward-i
+## A10 Nevalidirani _redirects and forwards_
 
 U ovim aplikacijama se ne koristi korisnički input za redirekciju, tj. sve url-ove za redirekciju formira sama aplikacija, tako da nismo u opasnosti od ovakvih napada.
 
