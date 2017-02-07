@@ -49,7 +49,7 @@ Zbog nepostojanja registrovanih korisnika, ovaj deo nije veoma značajan.
 
 ## A1 Injekcije
 
-Za sprečavanje JavaScript injekcije na serverskoj strani, u skladu sa preporukama, izbegavali smo `eval()`, `setTimeout()`, `setInterval()`, `Function()` za obradu korisničkog unosa i koristili smo strict mode. Od NoSQL injekcija nas dovoljno štiti mongoose koji proverava da li uneti podaci odgovaraju predviđenim tipovima. Kada bi neko poslao objekat kao što je `{ $ne: null }`, mongoose bi to pretvorio u tip koji je naveden u šemi (npr. String) tako da injekcija ne bi uspela. 
+Za sprečavanje JavaScript injekcije na serverskoj strani, u skladu sa [preporukama](http://nodegoat.herokuapp.com/tutorial/a1), izbegavali smo `eval()`, `setTimeout()`, `setInterval()`, `Function()` za obradu korisničkog unosa i koristili smo strict mode. Od NoSQL injekcija nas dovoljno štiti mongoose koji proverava da li uneti podaci odgovaraju predviđenim tipovima. Kada bi neko poslao objekat kao što je `{ $ne: null }`, mongoose bi to pretvorio u tip koji je naveden u šemi (npr. String) tako da injekcija ne bi uspela. 
 Mongoose nije komponenta za koju je poznato da ima bezbednosne propuste.
 
 `$where`, `db.eval`, `mapReduce`, `group` se smatraju nebezbednim funkcijama i mi ih ne koristimo.
