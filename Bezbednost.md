@@ -21,7 +21,7 @@ Naša aplikacija nema različite kategorije korisnika, niti bilo kakvu registrac
 Za zaštitu osetljivih podataka (kao što je npr. JMBG) se koristi enkripcija i dekripcija. Za enkripciju i dekripciju se koristi crypto modul za node. (https://nodejs.org/api/crypto.html)
 Osetljivi podaci se enkriptuju pre slanja u bazu, i dekriptuju ukoliko ih je neophodno prikazati. Algoritam korišćen za enkripciju je AES256.  
 
-Takođe, aplikacije koriste HTTPS za bezbednu komunikaciju.
+Takođe, sve aplikacije (uključujući i IssuerBank, AcquirerBank, PCC) koriste HTTPS za bezbednu komunikaciju.
 
 ## A5 Loša konfiguracija (Security misconfiguration)
 
