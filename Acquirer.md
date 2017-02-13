@@ -9,4 +9,4 @@ Prvo proverava da li merchant uopšte postoji u bazi Acquirer aplikacije (tabela
 
 Kada korisnik unese podatke o PAN-u, security code-u, datumu isticanja kartice i imenu i prezimenu, ti podaci se prosleđuju Acquirer veb servisu i tada se podaci proveravaju i izvršava se autorizacija transakcije. Od Acquirer veb servisa Acquirer veb aplikacija dobija rezultate o ishodu transakcije. Te podatke Acquirer veb aplikacija šalje Merchant veb aplikaciji kako bi dobila url na koji će se korisnik redirektovati. 
 
-*Da bi komunikacija normalno funkcionisala, trgovac mora biti registrovan kod Acquirer veb aplikacije, tj. prosleđeni Merchant ID i Merchant Password moraju postojati u tabeli _sellers_ u okviru baze podataka Acquirer Web App-a. *
+**Da bi komunikacija normalno funkcionisala, trgovac mora biti registrovan kod Acquirer veb aplikacije, tj. prosleđeni Merchant ID i Merchant Password moraju postojati u tabeli _sellers_ u okviru baze podataka Acquirer Web App-a.**
