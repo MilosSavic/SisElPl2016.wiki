@@ -10,6 +10,7 @@ Kompletna komunikacija učesnika u sistemu je opisana na slici 1. a same učesni
 * Banka kupca (Issuer) – Banka koja je zadužena za izdavanje platne kartice i upravljanje sredstvima kupca.
 
 ![Komunikacija između učesnika u sistemu](http://i.imgur.com/2LfSstz.png)
+
 **Slika 1 - Komunikacija između učesnika u sistemu**
 
 Učesnici u sistemu su predstavljeni odgovarajućim komponentama sistema. U svrhe optimizacije razvoja, sigurnije komunikacije između komponenata sistema i što boljeg oslikavanja potencijalne realne situacije odabrane su sledeće tehnologije za implementaciju komponenti sistema:
