@@ -9,4 +9,12 @@ Kompletna komunikacija učesnika u sistemu je opisana na slici 1. a same učesni
 * Centar za platne kartice (Payment Card Center) – Posrednik u komunikaciji između banaka učesnika koji omogućava ispravnu komunikaciju i transfer sredstava
 * Banka kupca (Issuer) – Banka koja je zadužena za izdavanje platne kartice i upravljanje sredstvima kupca.
 
-           ![Komunikacija između učesnika u sistemu](http://i.imgur.com/2LfSstz.png)
+![Komunikacija između učesnika u sistemu](http://i.imgur.com/2LfSstz.png)
+**Slika 1 - Komunikacija između učesnika u sistemu**
+
+Učesnici u sistemu su predstavljeni odgovarajućim komponentama sistema. U svrhe optimizacije razvoja, sigurnije komunikacije između komponenata sistema i što boljeg oslikavanja potencijalne realne situacije odabrane su sledeće tehnologije za implementaciju komponenti sistema:
+•	Node.js event-driven serversko JavaScript okruženje za izvršavanje aplikacija
+•	Angular.js front-end razvojni framework baziran na JavaScript-u 
+•	MongoDB NoSQL baza podataka document-oriented tipa
+•	Spring razvojni framework za Java bazirane serverske aplikacije
+•	H2 in-memory relaciona baza podataka
