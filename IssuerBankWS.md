@@ -2,7 +2,7 @@
 
 Web servis banke kupca ima zadatak da obradi i validira primljeni zahtev (primer zahteva se može videti na slici 1) za proveru i rezervaciju sredstava sa računa. 
 
-![AuthRequest zahtev](http://i.imgur.com/zXPyB8G.png)
+![AuthRequest zahtev](http://i.imgur.com/PgCY2GI.png)
 
 **Slika 1 - Primer zahteva za rezervaciju sredstava**
 
