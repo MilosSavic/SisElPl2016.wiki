@@ -9,4 +9,4 @@ Kompletna komunikacija učesnika u sistemu je opisana na slici 1. a same učesni
 * Centar za platne kartice (Payment Card Center) – Posrednik u komunikaciji između banaka učesnika koji omogućava ispravnu komunikaciju i transfer sredstava
 * Banka kupca (Issuer) – Banka koja je zadužena za izdavanje platne kartice i upravljanje sredstvima kupca.
 
-![Komunikacija između učesnika u sistemu](http://i.imgur.com/2LfSstz.png)
+           ![Komunikacija između učesnika u sistemu](http://i.imgur.com/2LfSstz.png)
