@@ -6,7 +6,7 @@ Web servis banke prodavca ima ulogu inicijatora komunikacije u lancu back-end we
 
 **Slika 1 - Primer zahteva**
 
-Primljeni zahtev, pored validacije formata polja, prolazi proveru broja kartice upotrebom Luhn-ovog algoritma prikazanog na slici 2, nakon čega se prosleđuje servisu centra za platne kartice.
+Primljeni zahtev, pored validacije formata polja, prolazi proveru broja kartice upotrebom Luhn algoritma prikazanog na slici 2, nakon čega se prosleđuje servisu centra za platne kartice.
 
 ![Luhn](http://i.imgur.com/DYkQmFN.png)
-**Slika 2 - Luhnov algoritam**
+**Slika 2 - Luhn algoritam**
