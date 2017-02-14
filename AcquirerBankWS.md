@@ -2,7 +2,7 @@
 
 Web servis banke prodavca ima ulogu inicijatora komunikacije u lancu back-end web servisa. Osnovni zadatak je prosleđivanje i validacija primljenog zahteva (primer zahteva se može videti na slici 1).
 
-![Primer zahteva](http://i.imgur.com/zXPyB8G.png)
+![Primer zahteva](http://i.imgur.com/PgCY2GI.png)
 
 **Slika 1 - Primer zahteva**
 
