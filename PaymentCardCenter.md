@@ -10,4 +10,4 @@ Sa validnog zahteva se, na osnovu izvučenog identifikacionog broja banke, prona
 
 ![Banka](http://i.imgur.com/TIXKMPb.png)
 
-**Pojednostavljen model banke u sistemu centra za platne kartice**
+**Slika 2 - pojednostavljen model banke u sistemu centra za platne kartice**
